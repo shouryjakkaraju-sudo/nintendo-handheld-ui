@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nintendo Handheld UI — Preview</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <p class="hint">Preview — same layout as the Python UI on your 5" 800×480 screen. Click tiles for gel animation.</p>
+
+    <div class="handheld">
+      <div class="screen" id="screen">
+        <div class="orb orb-red"></div>
+        <div class="orb orb-cyan"></div>
+
+        <header class="glass top-bar">
+          <span class="title">Nintendo Handheld</span>
+          <span class="status">● Online &nbsp;|&nbsp; Pi Zero 2 W &nbsp;|&nbsp; 72%</span>
+        </header>
+
+        <main class="grid">
+          <button class="tile glass gel" data-accent="#e60012">
+            <span class="accent"></span>
+            <span class="icon">🎮</span>
+            <span class="label">Games</span>
+          </button>
+          <button class="tile glass gel" data-accent="#00a0dc">
+            <span class="accent"></span>
+            <span class="icon">📷</span>
+            <span class="label">Album</span>
+          </button>
+          <button class="tile glass gel" data-accent="#787882">
+            <span class="accent"></span>
+            <span class="icon">⚙️</span>
+            <span class="label">Settings</span>
+          </button>
+          <button class="tile glass gel" data-accent="#ff8c00">
+            <span class="accent"></span>
+            <span class="icon">🛒</span>
+            <span class="label">Store</span>
+          </button>
+          <button class="tile glass gel" data-accent="#50c878">
+            <span class="accent"></span>
+            <span class="icon">🕹️</span>
+            <span class="label">Controllers</span>
+          </button>
+          <button class="tile glass gel" data-accent="#a05aff">
+            <span class="accent"></span>
+            <span class="icon">👤</span>
+            <span class="label">Profile</span>
+          </button>
+        </main>
+
+        <nav class="dock glass">
+          <div class="dock-pill" id="dockPill"></div>
+          <button class="dock-tab active" data-index="0">Home</button>
+          <button class="dock-tab" data-index="1">Apps</button>
+          <button class="dock-tab" data-index="2">Sleep</button>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
